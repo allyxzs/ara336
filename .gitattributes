@@ -1,0 +1,2 @@
+# .gitattributes — garante que o GitHub reconheça o PHP como linguagem principal.
+*.php linguist-detectable=true
